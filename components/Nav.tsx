@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 
 const LINKS = [
   { href: "/", label: "Dashboard" },
+  { href: "/learn", label: "Learn" },
   { href: "/exam", label: "Mock Exam" },
   { href: "/practice", label: "Practice" },
   { href: "/review", label: "History" },
@@ -33,7 +34,7 @@ export function Nav() {
               <Link
                 key={link.href}
                 href={link.href}
-                className={`rounded-lg px-3 py-1.5 text-sm font-medium transition-colors ${
+                className={`rounded-lg px-2.5 py-1.5 text-sm font-medium transition-colors sm:px-3 ${
                   active
                     ? "bg-clay-500 text-white"
                     : "text-ink-600 hover:bg-ink-100 hover:text-ink-900"
@@ -43,6 +44,18 @@ export function Nav() {
               </Link>
             );
           })}
+          <Link
+            href="/settings"
+            aria-label="Settings"
+            title="AI tutor settings"
+            className={`ml-1 flex h-8 w-8 items-center justify-center rounded-lg text-base transition-colors ${
+              pathname.startsWith("/settings")
+                ? "bg-clay-500 text-white"
+                : "text-ink-500 hover:bg-ink-100 hover:text-ink-900"
+            }`}
+          >
+            ⚙
+          </Link>
         </nav>
       </div>
     </header>

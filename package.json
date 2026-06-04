@@ -30,7 +30,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "validate": "tsx scripts/validate.mjs"
+    "validate": "tsx scripts/validate.mjs",
+    "validate:course": "tsx scripts/validate-course.mjs"
   },
   "dependencies": {
     "next": "^15.5.19",
